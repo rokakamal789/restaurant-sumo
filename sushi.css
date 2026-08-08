@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #070b11;
+    color: white;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff2b2b;
+}
+
+.book-btn {
+    background: #ff2b2b;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+
+    width: 155px;
+    max-height: 560px;
+
+    padding: 10px;
+
+    background: rgba(35, 35, 35, 0.95);
+
+    border: 1px solid #3d3d3d;
+    border-radius: 24px;
+
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+
+    z-index: 999;
+}
+
+/* scrollbar */
+.sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 10px;
+}
+
+.sidebar a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 38px;
+
+    color: #eee;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.sidebar a:hover {
+    background: #ff2b2b;
+    color: white;
+
+    transform: translateX(-3px);
+}
+
+
+/* ================= MENU TITLE ================= */
+
+.menu-h {
+    text-align: center;
+
+    margin-top: 120px;
+    margin-bottom: 45px;
+
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.menu-h h1 {
+    font-size: 45px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.menu-h h1::after {
+    content: "";
+
+    display: block;
+
+    width: 55px;
+    height: 3px;
+
+    margin: 12px auto;
+
+    background: #ff2b2b;
+    border-radius: 10px;
+}
+
+.menu-h p {
+    font-size: 17px;
+    color: #9ca3af;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* ================= SECTIONS ================= */
+
+.Salad {
+    width: calc(100% - 220px);
+
+    margin: 40px;
+    margin-right: 200px;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 25px;
+
+    /* مهم عشان الـ navbar */
+    scroll-margin-top: 100px;
+
+    margin-bottom: 100px;
+}
+
+
+/* ================= SECTION TITLE ================= */
+
+.menu-header {
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    margin-bottom: 10px;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+.menu-header h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.menu-header h1::after {
+    content: "";
+
+    display: block;
+
+    width: 45px;
+    height: 3px;
+
+    margin: 10px auto;
+
+    background: #ff6f6f;
+
+    border-radius: 10px;
+}
+
+
+/* ================= CARDS ================= */
+
+.card {
+    position: relative;
+
+    min-height: 250px;
+
+    background: linear-gradient(
+        145deg,
+        #333333,
+        #272727
+    );
+
+    border: 1px solid #3b3b3b;
+
+    border-radius: 22px;
+
+    padding: 25px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* card hover */
+
+.card:hover {
+    transform: translateY(-8px);
+
+    border-color: #ff6f6f;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+
+/* card name */
+
+.card h3 {
+    font-size: 24px;
+
+    margin-bottom: 12px;
+
+    font-weight: bold;
+
+    line-height: 1.25;
+
+    text-align: center;
+}
+
+
+/* price */
+
+.card h4 {
+    margin-bottom: 20px;
+
+    text-align: center;
+
+    font-size: 25px;
+
+    color: #ff7070;
+}
+
+
+/* description */
+
+.card p {
+    color: #aeb7c2;
+
+    line-height: 1.7;
+
+    font-size: 16px;
+}
+
+
+/* special text */
+
+.special {
+    color: #ff7070;
+    font-weight: 400;
+    font-size: 15px;
+}
